@@ -1,6 +1,6 @@
 --create database 
-CREATE DATABASE moodtape
---travailler dedans
+CREATE DATABASE moodtape;
+--travailler dans moodtape
 USE moodtape;
 -- create table playlist
 CREATE table playlist( id INT AUTO_INCREMENT PRIMARY KEY,
@@ -23,5 +23,5 @@ date_ajout date DEFAULT (CURRENT_DATE),
 FOREIGN KEY (playlist_id) REFERENCES playlist(id) ON DELETE CASCADE 
 );
 
-
+SELECT * FROM morceaux;
 
