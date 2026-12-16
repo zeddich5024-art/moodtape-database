@@ -76,3 +76,18 @@ SELECT COUNT(*) FROM morceaux WHERE playlist_id=1;
 
 --------------------------------------------------------------------------------------------------------------------------------------------------
 
+-- Niveau 5
+-- afficher le nombre de morceaux par genre.
+SELECT genre,COUNT(*) AS total_morceaux FROM morceaux GROUP BY genre;
+
+-- afficher les écoutes par artiste, du plus au moins écouté.
+SELECT artiste,SUM(nmb_ecoutes) FROM morceaux GROUP BY artiste ORDER BY SUM(nmb_ecoutes)  DESC;
+
+-- afficher les genres qui ont au moins 3 morceaux.
+SELECT genre,COUNT(*) FROM morceaux GROUP BY genre HAVING COUNT(*)>=3;
+
+-- afficher le nombre de morceaux de chaque playlist.
+SELECT playlist_id,COUNT(*) FROM morceaux GROUP BY playlist_id;
+
+-- afficher les playlists d'au moins 5 morceaux.
+SELECT playlist_id,COUNT(*) FROM morceaux GROUP BY playlist_id HAVING COUNT(*)>=5;
