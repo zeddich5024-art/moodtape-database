@@ -53,3 +53,26 @@ SELECT * FROM morceaux ORDER BY genre ASC , title ASC;
 SELECT * FROM morceaux ORDER BY date_ajout DESC LIMIT 10;
 
 -------------------------------------------------------------------------------------------------------------------------------
+
+-- Niveau 4
+-- afficher le nombre total de morceaux.
+SELECT COUNT(*) FROM morceaux;
+
+-- afficher a durée moyenne, en secondes puis en minutes arrondies.
+SELECT SUM(duree)/COUNT(*) AS moyenne_en_secondes FROM morceaux;
+SELECT SUM(duree)/(COUNT(*) * 60) AS moyenne_en_minutes FROM morceaux;
+
+-- afficher la durée du morceau le plus long et du plus court.
+SELECT MIN(duree),MAX(duree) FROM morceaux;
+
+-- afficher le total des écoutes de la plateforme.
+SELECT SUM(nmb_ecoutes) FROM morceaux;
+
+-- afficher la durée totale du catalogue en minutes.
+SELECT SUM(duree)/60 AS catalogue_en_minutes FROM morceaux;
+
+-- afficher combien de morceaux contient la playlist n°1.
+SELECT COUNT(*) FROM morceaux WHERE playlist_id=1;
+
+--------------------------------------------------------------------------------------------------------------------------------------------------
+
