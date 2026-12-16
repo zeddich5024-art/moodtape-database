@@ -7,6 +7,8 @@ values
 ("My Private Mix","Zakaria","road_trip",FALSE,"2026-12-10"), 
 ("Road Music","Youssef","road_trip",TRUE,"2026-12-12");
 
+insert into playlist(nom,pseudo,mood,type,date)
+VALUES ("Study Focus", "Zakaria", "Study", FALSE, "2026-12-16");
 SELECT * FROM playlist;
 -- ajouter les morceaux
 insert into morceaux (title,artiste,playlist_id,genre,duree,annee_sortie,nmb_ecoutes,date_ajout) 
