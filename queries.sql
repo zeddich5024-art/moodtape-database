@@ -33,3 +33,23 @@ SELECT * FROM morceaux WHERE genre='Raï' OR genre='Gnaoua' OR genre='Chaâbi';
 
 -- afficher les playlists privées au mood study.
 SELECT * FROM playlist WHERE mood='study' AND type = FALSE;
+
+----------------------------------------------------------------------------------------------------------------------------------------------
+
+-- Niveau 3
+-- afficher les morceaux du plus récent au plus ancien.
+SELECT * FROM morceaux ORDER BY date_ajout DESC;
+
+-- afficher le Top 5 des morceaux les plus écoutés.
+SELECT * FROM morceaux ORDER BY nmb_ecoutes DESC LIMIT 5;
+
+-- afficher les 3 morceaux les plus courts.
+SELECT * FROM morceaux ORDER BY duree ASC LIMIT 3;
+
+-- afficher les morceaux triés par genre, puis par titre.
+SELECT * FROM morceaux ORDER BY genre ASC , title ASC;
+
+--  afficher les 10 derniers morceaux ajoutés.
+SELECT * FROM morceaux ORDER BY date_ajout DESC LIMIT 10;
+
+-------------------------------------------------------------------------------------------------------------------------------
