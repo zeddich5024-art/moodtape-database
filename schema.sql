@@ -17,7 +17,7 @@ artiste VARCHAR(50) NOT NULL,
 playlist_id INT NOT NULL, 
 genre VARCHAR(50) NOT NULL, 
 duree INT NOT NULL CHECK (duree > 0), 
-annee_sortie date, 
+annee_sortie YEAR, 
 nmb_ecoutes INT DEFAULT 0 CHECK (nmb_ecoutes >=0), 
 date_ajout date DEFAULT (CURRENT_DATE), 
 FOREIGN KEY (playlist_id) REFERENCES playlist(id) ON DELETE CASCADE 

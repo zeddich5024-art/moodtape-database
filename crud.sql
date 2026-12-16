@@ -2,7 +2,7 @@
 INSERT INTO morceaux
 (title, artiste, playlist_id, genre, duree, annee_sortie, nmb_ecoutes, date_ajout)
 VALUES
-("New Dreams", "Adam Blue", 2, "Pop", 210, "2025-04-02", 0, "2026-12-15");
+("New Dreams", "Adam Blue", 2, "Pop", 210, 2025, 0, "2026-12-15");
 
 SELECT * FROM morceaux;
 -- UPDATE
