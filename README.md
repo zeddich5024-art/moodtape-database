@@ -118,7 +118,7 @@ DESCRIBE morceaux;
 
 ### Capture d'écran
 
-![DESCRIBE terminal](captures/DESCRIBE%20terminal.png)
+![DESCRIBE terminal](captures.png)
 
 ---
 
@@ -487,6 +487,7 @@ LEFT JOIN morceaux AS m
     ON p.id = m.playlist_id
 GROUP BY p.mood;
 ```
+**un second ERD où un morceau peut être dans plusieurs playlists**
 
 ---
 
