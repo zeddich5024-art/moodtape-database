@@ -116,10 +116,6 @@ DESCRIBE playlists;
 DESCRIBE morceaux;
 ```
 
-### Capture d'écran
-
-![DESCRIBE terminal](captures.png)
-
 ---
 
 ## Insertion des données (seed.sql)
