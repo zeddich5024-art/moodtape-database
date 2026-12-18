@@ -488,7 +488,7 @@ LEFT JOIN morceaux AS m
 GROUP BY p.mood;
 ```
 **un second ERD où un morceau peut être dans plusieurs playlists**
-![ERD 2](captures/ERD 2.png)
+![ERD 2](captures/ERD2.png)
 ---
 
 ## Structure du projet
